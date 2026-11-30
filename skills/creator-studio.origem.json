@@ -1,0 +1,53 @@
+{
+  "repository": "https://github.com/SkillMedev/creator-studio",
+  "ref": "main",
+  "commit": "21980fd85666053f4385fbf254bf960f03d34279",
+  "installed_on": "2026-11-10",
+  "scope": "project",
+  "license": "MIT",
+  "license_file": "creator-studio.LICENSE",
+  "skills": [
+    {
+      "name": "content-repurposing",
+      "upstream_path": "skills/content-repurposing/SKILL.md",
+      "local_path": "content-repurposing/SKILL.md",
+      "sha256": "a244ec870e6203e3633f73d8280c524741adce2dca88d52767f7e752370199d9"
+    },
+    {
+      "name": "creator-content-calendar",
+      "upstream_path": "skills/creator-content-calendar/SKILL.md",
+      "local_path": "creator-content-calendar/SKILL.md",
+      "sha256": "567aca7de884c53fd3a9d78d2e6a4b77370f757bd104b23cf3127c5c0213a621"
+    },
+    {
+      "name": "show-notes-writer",
+      "upstream_path": "skills/show-notes-writer/SKILL.md",
+      "local_path": "show-notes-writer/SKILL.md",
+      "sha256": "5f55b6b01c7f536224ddd58713d5e6abefe9f5673179638b9993475d9c02b7be"
+    },
+    {
+      "name": "thumbnail-concept",
+      "upstream_path": "skills/thumbnail-concept/SKILL.md",
+      "local_path": "thumbnail-concept/SKILL.md",
+      "sha256": "27034fbe819b47e088aa02af1fadc98115e44059fca784744743e8c1b8d148be"
+    },
+    {
+      "name": "video-hook-writer",
+      "upstream_path": "skills/video-hook-writer/SKILL.md",
+      "local_path": "video-hook-writer/SKILL.md",
+      "sha256": "45b08365a48433242d64557c0aa4f378af3cfb41d3b386b6994760278c2e4836"
+    },
+    {
+      "name": "webinar-funnel-builder",
+      "upstream_path": "skills/webinar-funnel-builder/SKILL.md",
+      "local_path": "webinar-funnel-builder/SKILL.md",
+      "sha256": "66950784ef909949648627484b135dbda2177d3cdefdbac1f9206461f15bbd6b"
+    },
+    {
+      "name": "youtube-script-writer",
+      "upstream_path": "skills/youtube-script-writer/SKILL.md",
+      "local_path": "youtube-script-writer/SKILL.md",
+      "sha256": "c07ba399a3e7d043734c28b36ed680a3dd1cb7fe47b61e9560f5d1d9d2298013"
+    }
+  ]
+}

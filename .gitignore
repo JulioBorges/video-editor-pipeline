@@ -1,0 +1,26 @@
+# Segredos locais
+.env
+.env.local
+
+# Dependências, caches e arquivos do sistema
+node_modules/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.DS_Store
+*.log
+
+# Mídia, projetos e entregas do criador (não versionados)
+Material Bruto/*
+!Material Bruto/README.md
+Projetos/*
+!Projetos/README.md
+Exportações/*
+!Exportações/README.md
+Referencias/*
+!Referencias/README.md
+
+# Modelos binários locais (ex.: whisper.cpp)
+ferramentas/modelos/

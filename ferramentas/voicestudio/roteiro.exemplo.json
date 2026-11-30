@@ -1,0 +1,20 @@
+{
+  "profile_id": "SEU_PROFILE_ID",
+  "language": "pt",
+  "speed": 1.0,
+  "seed": 42,
+  "fps": 30,
+  "trim_edges": false,
+  "scenes": [
+    {
+      "id": "cena-01",
+      "text": "Com a minha voz, cada roteiro ganha vida. Agora, vamos transformar esta ideia em vídeo.",
+      "visual": {"type": "motion", "brief": "Revelar o título acompanhando a fala."}
+    },
+    {
+      "id": "cena-02",
+      "text": "A narração define o ritmo. As imagens de apoio e as animações acompanham cada parte da história.",
+      "visual": {"type": "b-roll", "pexels_query": "video editing timeline", "brief": "Ilustrar a montagem."}
+    }
+  ]
+}
