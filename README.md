@@ -67,4 +67,4 @@ cd ferramentas/voicestudio && python3 -m unittest test_narrar.py && cd ../..
 - `skills/color-grade-ai/`: [isaacrowntree/color-grade-ai](https://github.com/isaacrowntree/color-grade-ai), licença MIT (ver `skills/color-grade-ai/LICENSE`).
 - `skills/google-flow/`: baseada em `GTAI-1/flow-mcp`, `cmate0s/google-flow-skill` e `zysilm/video-producer-skill`.
 
-Este repositório ainda não define uma licença própria.
+Este repositório é distribuído sob a [licença MIT](LICENSE).
